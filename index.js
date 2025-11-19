@@ -11,6 +11,10 @@ function increment() {
     count += 1
     countEl.innerText = count
 }
+function decrement(){
+    count -= 1
+    countEl.innerText = count
+}
 
 function save() {
     // alert(count)
@@ -19,6 +23,8 @@ function save() {
     // 3. Render the variable in the saveEl using innerText
     saveEl.textContent += prevEntries
     // NB: Make sure to not delete the existing content of the paragraph
+    countEl.textContent = 0
+    count = 0
 
 }
 
